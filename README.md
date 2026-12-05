@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/serverinfo-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Server Info` `Utility` `Bot` `Code`
 
 ## 🚀 Setup
